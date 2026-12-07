@@ -338,8 +338,8 @@ importers:
         specifier: 9.0.0
         version: 9.0.0(@capacitor/core@9.1.0)
       '@capacitor/filesystem':
-        specifier: 8.1.6
-        version: 8.1.6(@capacitor/core@9.1.0)
+        specifier: 9.0.0
+        version: 9.0.0(@capacitor/core@9.1.0)
       '@capacitor/preferences':
         specifier: 8.0.1
         version: 8.0.1(@capacitor/core@9.1.0)
@@ -563,10 +563,10 @@ packages:
   '@capacitor/core@9.1.0':
     resolution: {integrity: sha512-vX7+XBqmgvg3y2ouMonbKV22lix8+L0kVMKzKL/Hb/UZ+iM9Nsku3UuTc/acin2G2StFMD9Q38qWkFhCfn67cw==}
 
-  '@capacitor/filesystem@8.1.6':
-    resolution: {integrity: sha512-gDSaxJB85Q4Iy0Ot4Qd/i8bCFK+qkT6RDQdr1Mv51UgWvHJQHXw+kzGP8wniBklakOor4Gh/6r4rEEFd0U+6Ww==}
+  '@capacitor/filesystem@9.0.0':
+    resolution: {integrity: sha512-+vyUuzuWFpBAhzOUF1AbfX4BqnUhRZBRrIDyYsBMjwoW9Y9PgJ/4RXDVQTm8pADasdvpGV6qF9jMJgSV+/GXCg==}
     peerDependencies:
-      '@capacitor/core': '>=8.0.0'
+      '@capacitor/core': '>=9.0.0'
 
   '@capacitor/preferences@8.0.1':
     resolution: {integrity: sha512-T6no3ebi79XJCk91U3Jp/liJUwgBdvHR+s6vhvPkPxSuch7z3zx5Rv1bdWM6sWruNx+pViuEGqZvbfCdyBvcHQ==}
@@ -9440,7 +9440,7 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@capacitor/filesystem@8.1.6(@capacitor/core@9.1.0)':
+  '@capacitor/filesystem@9.0.0(@capacitor/core@9.1.0)':
     dependencies:
       '@capacitor/core': 9.1.0
       '@capacitor/synapse': 1.0.4
