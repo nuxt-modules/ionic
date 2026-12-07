@@ -335,8 +335,8 @@ importers:
   playground:
     devDependencies:
       '@capacitor/camera':
-        specifier: 8.2.7
-        version: 8.2.7(@capacitor/core@9.1.0)
+        specifier: 9.0.0
+        version: 9.0.0(@capacitor/core@9.1.0)
       '@capacitor/filesystem':
         specifier: 8.1.6
         version: 8.1.6(@capacitor/core@9.1.0)
@@ -550,10 +550,10 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@capacitor/camera@8.2.7':
-    resolution: {integrity: sha512-j5xRwPH+cxeOHvzAszELC5ZhSyMni4vdCdQLvNAkwSE2IqMAsYH5d04NOdKxfzb5tibCFI6L9eorQxZ4SnEyvQ==}
+  '@capacitor/camera@9.0.0':
+    resolution: {integrity: sha512-Q4kC52z28+6GUTOc8UgM4gcCWvHnFNYRgeta2HbTbUvVO6DguRYhSK95n5EL7g83gKvgYHQzGYJPodckFLBfcg==}
     peerDependencies:
-      '@capacitor/core': '>=8.0.0'
+      '@capacitor/core': '>=9.0.0'
 
   '@capacitor/cli@9.1.0':
     resolution: {integrity: sha512-LDF8k3b3TMteE8NWwZSk+smQhMOf/sVV3AprVMvZoWKyvB4251Ktv1XidkJZkG+WDq2X1QruaxFhOOHZPiHcBQ==}
@@ -9408,7 +9408,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@capacitor/camera@8.2.7(@capacitor/core@9.1.0)':
+  '@capacitor/camera@9.0.0(@capacitor/core@9.1.0)':
     dependencies:
       '@capacitor/core': 9.1.0
 
